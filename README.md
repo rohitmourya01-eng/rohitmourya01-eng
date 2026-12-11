@@ -1,13 +1,35 @@
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" />
 
 # 💫 Hi 👋, I'm Rohit Maurya
-### IT Infrastructure Veteran (7+ Yrs) from India → DevOps & Cloud Engineer in the Making | Automating Everything, One Pipeline at a Time
+### Desktop Support Engineer (8+ Yrs) → Microsoft Certified: Azure Administrator Associate (AZ-104) | Cloud & DevOps Engineer
 
-- 🌱 **I'm currently learning:** DevOps and Cloud Engineering (AWS + Azure) — CI/CD pipelines, Terraform, Ansible, Kubernetes, and cloud infrastructure fundamentals
-- 🚀 **I'm currently working on:** Building hands-on DevOps projects — a CI/CD pipeline with Jenkins, Maven, SonarQube, and Docker; Infrastructure as Code with Terraform and Ansible on Azure; and container orchestration with Kubernetes (Minikube, kOps, EKS)
-- 👯 **I'm looking to collaborate on:** DevOps and cloud automation projects — CI/CD pipelines, Infrastructure as Code, and Kubernetes deployments
-- 🤔 **I'm looking for help with:** Real-world DevOps best practices, cloud architecture design, and interview preparation for DevOps/Cloud Engineer roles
-- 💬 **Ask me about:** DevOps tools (Jenkins, Docker, Kubernetes, Terraform, Ansible), AWS & Azure cloud services, CI/CD pipelines, and my transition from IT Support to DevOps
+I support enterprise IT environments and build cloud and DevOps projects on AWS and Azure. I'm looking for Cloud Support, DevOps and Infrastructure roles.
+
+- 🏅 **Certified:** [Microsoft Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/api/credentials/share/en-us/RohitMaurya-1279/86C5F45F86A86F32?sharingId=AC67A1DC7D35B07C)
+- 📚 **Studying now:** AWS Solutions Architect Associate (SAA-C03), then AZ-400 (DevOps Engineer Expert)
+- 🚀 **Hands-on projects:**
+  - CI/CD with Jenkins, Maven, SonarQube, Nexus and deployment to Tomcat
+  - Security scanning pipeline with SonarQube and Trivy, pushing images to DockerHub
+  - Kubernetes on AWS with kOps, plus Helm, ArgoCD, Prometheus and Grafana
+  - Azure AKS with NGINX Ingress and a custom domain
+  - Terraform on Azure and AWS
+  - Banking chatbot with Amazon Lex V2, Lambda and DynamoDB
+  - Static website hosting on AWS S3
+- 🤝 **Open to collaborate on:** CI/CD pipelines, Infrastructure as Code and Kubernetes deployments
+- 💬 **Ask me about:** moving from IT support into cloud and DevOps, AWS and Azure services, and Jenkins, Docker, Kubernetes and Terraform
+
+### 🛠 Tech Stack
+
+**Cloud:** AWS · Microsoft Azure
+**CI/CD:** Jenkins · Azure DevOps · AWS CodePipeline · Maven · SonarQube · Nexus · Trivy
+**Containers:** Docker · Kubernetes (Minikube, kOps, EKS, AKS) · Helm · ArgoCD
+**IaC:** Terraform · Ansible · AWS CloudFormation
+**Monitoring:** Prometheus · Grafana · CloudWatch · Azure Monitor
+**Other:** Linux · Git · Bash
+
+### 📫 Connect with me
+
+[LinkedIn](https://linkedin.com/in/rohit-maurya-b3a58b14b)
 - 😄 **Call me:** Rohit
 - ⚡ **Fun fact:** I Love Tech and Tech Loves Me
 
